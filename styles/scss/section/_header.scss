@@ -1,0 +1,133 @@
+.header {
+  margin-top: 20px;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 110px;
+}
+
+.logo__bmw {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 2px solid #f5f5f5;
+  border-radius: 50%;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+}
+
+.header__nav-item {
+  position: relative;
+  color: #aab4bd;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 180ms ease;
+}
+
+.header__nav-item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 1px;
+  transform: scaleX(0);
+  background: #fff;
+  transition: transform 180ms ease;
+}
+
+.header__nav-item:hover,
+.header__nav-item--active {
+  color: #fff;
+}
+
+.header__nav-item:hover::after,
+.header__nav-item--active::after {
+  transform: scaleX(1);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 110px;
+  justify-content: flex-end;
+}
+
+.icon-button {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.icon-button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.header__divider {
+  width: 1px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+@media (max-width: 900px) {
+  .header {
+    width: min(100% - 32px, 1280px);
+  }
+
+  .nav {
+    gap: 16px;
+  }
+
+  .nav__link {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 620px) {
+  .header {
+    height: 64px;
+  }
+
+  .logo {
+    min-width: auto;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .header__actions {
+    min-width: auto;
+  }
+}

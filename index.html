@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW M4 — Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/css/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <a href="https://bmw.com">
+          <img src="./img/bmw-logo.png" alt="bmw logo icon" width="70px" height="70px" loading="lazy">
+          <img src="./img/bmw-m-logo.png" alt="bmw m logo" width="100px" height="70px">
+        </a>
+
+      </div>
+
+      <nav class="header__nav" aria-label="Основная навигация">
+        <ul class="header__nav-list">
+          <li><a class="header__nav-item header__nav-item--active" href="#cars">Cars</a></li>
+          <li><a class="header__nav-item" href="#history">History</a></li>
+          <li><a class="header__nav-item" href="#service">Service</a></li>
+          <li><a class="header__nav-item" href="#shop">Shop</a></li>
+          <li><a class="header__nav-item" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-button" type="button" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+        </button>
+
+        <span class="header__divider"></span>
+
+        <button class="icon-button" type="button" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.2" />
+            <path d="m16 16 4.2 4.2" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__stripes" aria-hidden="true">
+          <span class="hero__stripe hero__stripe--blue"></span>
+          <span class="hero__stripe hero__stripe--dark"></span>
+          <span class="hero__stripe hero__stripe--red"></span>
+        </div>
+
+        <div class="hero__content">
+
+          <h1 class="hero__title">
+            The BMW M4: <span>Power That Never Hesitates.</span>
+          </h1>
+
+          <p class="hero__description">
+            Experience the BMW M4 — unmistakable power, precision engineering,
+            and adrenaline-packed performance.
+            <br>
+            Every drive demands attention. Every corner rewards commitment.
+          </p>
+
+          <div class="hero__car">
+            <img src="./img/hero-car.png" alt="BMW M4 Competition">
+          </div>
+
+          <aside class="hero__steps" aria-label="Разделы автомобиля">
+            <a class="hero__step hero__step--active" href="#design">Design</a>
+            <a class="hero__step" href="#exterior">Exterior</a>
+            <a class="hero__step" href="#interior">Interior</a>
+            <a class="hero__step" href="#configuration">Configuration</a>
+          </aside>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>3.4 sec</strong>
+              <span>Acceleration<br>0–100 km/h</span>
+            </div>
+
+            <div class="stat">
+              <strong>3.0L I6</strong>
+              <span>Engine</span>
+            </div>
+
+            <div class="stat">
+              <strong>510 hp</strong>
+              <span>Power</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__bottom-line" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+
+</body>
+
+</html>
