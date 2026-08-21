@@ -3,7 +3,6 @@
   min-height: 760px;
   height: calc(100vh - 94px);
   max-height: 920px;
-  overflow: hidden;
   isolation: isolate;
 }
 
@@ -23,7 +22,7 @@
 }
 
 .hero__title {
-  font-size: clamp(38px, 2vw, 68px);
+  font-size: 70px;
   line-height: 0.98;
   font-weight: 800;
   letter-spacing: -0.045em;
@@ -31,7 +30,7 @@
 }
 
 .hero__title span{
-  font-size: clamp(38px, 4.2vw, 68px)
+  font-size: 60px;
 }
 
 
@@ -55,27 +54,25 @@
 
 .hero__stripe {
   position: absolute;
-  top: 0;
+  z-index: 2;
+  top: -94px;
   bottom: 0;
   display: block;
+  width: 180px;
 }
 
 .hero__stripe--blue {
-  left: 0;
-  width: 90px;
   background: var(--blue);
 }
 
 .hero__stripe--dark{
-    left: 90px;
-    width: 90px;
     background: var(--dark);
+    left: 180px;
 }
 
 .hero__stripe--red {
-  left: 180px;
-  width: 90px;
   background: var(--red);
+  left: 360px;
 }
 
 .hero__car {

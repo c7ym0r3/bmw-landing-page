@@ -28,6 +28,10 @@
   letter-spacing: -0.4px;
 }
 
+.header__nav{
+  z-index: 3;
+}
+
 .header__nav-list {
   display: flex;
   align-items: center;
