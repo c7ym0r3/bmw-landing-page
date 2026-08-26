@@ -48,3 +48,15 @@ a {
   max-width: min(1480px, calc(100% - 72px));
   margin-inline: auto;
 }
+
+@media (max-width: 900px) {
+  .container {
+    max-width: min(1480px, calc(100% - 48px));
+  }
+}
+
+@media (max-width: 620px) {
+  .container {
+    max-width: min(1480px, calc(100% - 32px));
+  }
+}

@@ -1,0 +1,194 @@
+.smart {
+  padding: 100px 0 120px;
+
+  background: var(--bg);
+}
+
+.smart__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 80px;
+}
+
+.smart__title {
+  margin: 0 0 28px;
+
+  color: #f5f7f9;
+
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.smart__text {
+  max-width: 520px;
+  margin: 0 0 18px;
+
+  color: var(--muted);
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.smart__text:last-of-type {
+  margin-bottom: 40px;
+}
+
+.smart__features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.smart__feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  max-width: 150px;
+}
+
+.smart__feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+}
+
+.smart__feature-icon svg {
+  width: 18px;
+  height: 18px;
+
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.smart__feature-text {
+  color: #e8ecef;
+
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.smart__media img {
+  display: block;
+
+  width: 100%;
+  height: 460px;
+
+  object-fit: cover;
+}
+
+/* ===== Tablets (large) ===== */
+@media (max-width: 1200px) {
+  .smart {
+    padding: 80px 0 96px;
+  }
+
+  .smart__grid {
+    gap: 56px;
+  }
+
+  .smart__title {
+    font-size: 32px;
+  }
+
+  .smart__media img {
+    height: 400px;
+  }
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 1024px) {
+  .smart {
+    padding: 64px 0 72px;
+  }
+
+  .smart__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .smart__media {
+    order: -1;
+  }
+
+  .smart__media img {
+    height: 320px;
+  }
+
+  .smart__title {
+    font-size: 28px;
+  }
+
+  .smart__text {
+    max-width: 100%;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 620px) {
+  .smart {
+    padding: 48px 0 56px;
+  }
+
+  .smart__grid {
+    gap: 24px;
+  }
+
+  .smart__title {
+    font-size: 22px;
+  }
+
+  .smart__text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .smart__text:last-of-type {
+    margin-bottom: 28px;
+  }
+
+  .smart__features {
+    gap: 20px;
+  }
+
+  .smart__feature {
+    max-width: 130px;
+  }
+
+  .smart__feature-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .smart__feature-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .smart__feature-text {
+    font-size: 12.5px;
+  }
+
+  .smart__media img {
+    height: 220px;
+  }
+}

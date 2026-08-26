@@ -222,6 +222,166 @@
 
       </div>
     </section>
+
+    <section class="showcase" id="showcase">
+      <div class="container">
+        <nav class="showcase__nav" aria-label="Просмотр модели">
+          <a class="showcase__nav-item showcase__nav-item--active" href="#">360&deg; View</a>
+          <a class="showcase__nav-item" href="#">Switch Models</a>
+          <a class="showcase__nav-item" href="#">Customize colors</a>
+        </nav>
+
+        <div class="showcase__carousel">
+          <div class="showcase__car showcase__car--side showcase__car--left">
+            <img src="./img/car-red.png" alt="BMW M4 красного цвета" loading="lazy">
+          </div>
+
+          <div class="showcase__car showcase__car--main">
+            <span class="showcase__ring" aria-hidden="true"></span>
+            <img src="./img/car-silver.png" alt="BMW M4 серебристого цвета">
+          </div>
+
+          <div class="showcase__car showcase__car--side showcase__car--right">
+            <img src="./img/car-blue.png" alt="BMW M4 синего цвета" loading="lazy">
+          </div>
+        </div>
+
+        <div class="showcase__controls">
+          <div class="showcase__switcher">
+            <button class="showcase__arrow" type="button" aria-label="Предыдущая модель">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" />
+              </svg>
+            </button>
+            <span class="showcase__switcher-name">BMW M4</span>
+            <button class="showcase__arrow" type="button" aria-label="Следующая модель">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="showcase__palette">
+            <button class="showcase__arrow" type="button" aria-label="Предыдущие цвета">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" />
+              </svg>
+            </button>
+
+            <ul class="showcase__colors" aria-label="Выбор цвета кузова">
+              <li><button class="showcase__color showcase__color--white showcase__color--active" type="button"
+                  aria-label="Белый"></button></li>
+              <li><button class="showcase__color showcase__color--green" type="button" aria-label="Зелёный"></button>
+              </li>
+              <li><button class="showcase__color showcase__color--red" type="button" aria-label="Красный"></button></li>
+              <li><button class="showcase__color showcase__color--gray" type="button" aria-label="Серый"></button></li>
+              <li><button class="showcase__color showcase__color--navy" type="button" aria-label="Тёмно-синий"></button>
+              </li>
+              <li><button class="showcase__color showcase__color--orange" type="button" aria-label="Оранжевый"></button>
+              </li>
+              <li><button class="showcase__color showcase__color--yellow" type="button" aria-label="Жёлтый"></button>
+              </li>
+            </ul>
+
+            <button class="showcase__arrow" type="button" aria-label="Следующие цвета">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="showcase__actions">
+            <button class="showcase__btn showcase__btn--select" type="button">Select</button>
+            <button class="showcase__btn showcase__btn--cancel" type="button">Cancel</button>
+          </div>
+        </div>
+
+        <p class="showcase__caption">Elegance perfected in every shade.</p>
+      </div>
+    </section>
+
+    <section class="engineering" id="engineering">
+      <div class="container">
+        <img class="engineering__wheel" src="./img/wheel-outline.png" alt="" aria-hidden="true" loading="lazy">
+
+        <div class="engineering__media">
+          <img src="./img/bmw m4 autmn.jpg" alt="BMW M4 на фоне осеннего леса" loading="lazy">
+        </div>
+
+        <div class="engineering__info">
+          <div class="engineering__panel">
+            <h2 class="engineering__title">Digital Performance Engineering</h2>
+          </div>
+
+          <a class="engineering__link" href="#">
+            Learn More
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="smart" id="smart-technology">
+      <div class="container">
+        <div class="smart__grid">
+          <div class="smart__content">
+            <h2 class="smart__title">Smart Technology. Confident Control.</h2>
+
+            <p class="smart__text">
+              The BMW M4's digital cockpit and infotainment deliver seamless connectivity,
+              intuitive controls, and real-time driving information.
+            </p>
+
+            <p class="smart__text">
+              Intelligent safety systems enhance every drive with advanced assistance,
+              improved visibility, and real-time monitoring, ensuring confidence, control,
+              and uncompromised performance.
+            </p>
+
+            <ul class="smart__features">
+              <li class="smart__feature">
+                <span class="smart__feature-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="10" width="18" height="7" rx="2" />
+                    <path d="M5 10l2-5h10l2 5" />
+                    <circle cx="7.5" cy="17" r="1.5" />
+                    <circle cx="16.5" cy="17" r="1.5" />
+                  </svg>
+                </span>
+                <span class="smart__feature-text">Seamless CarPlay Connectivity</span>
+              </li>
+
+              <li class="smart__feature">
+                <span class="smart__feature-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </span>
+                <span class="smart__feature-text">Top Safety Ratings</span>
+              </li>
+
+              <li class="smart__feature">
+                <span class="smart__feature-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+                  </svg>
+                </span>
+                <span class="smart__feature-text">Advanced Driver Assistance</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="smart__media">
+            <img src="./img/bmw inside.jpg" alt="Салон BMW M4 с цифровой приборной панелью" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
 
